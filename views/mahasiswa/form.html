@@ -1,0 +1,9 @@
+<h2 class="text-xl font-bold mb-4">Form Mahasiswa</h2>
+<form method="POST" action="{{action}}">
+    <input name="nama" value="{{nama}}" placeholder="Nama" class="border p-2 w-full mb-3">
+    <select name="jurusan_id" class="border p-2 w-full mb-3">
+        {{options}}
+    </select>
+    <input name="angkatan" value="{{angkatan}}" placeholder="Angkatan" class="border p-2 w-full mb-3">
+    <button class="bg-blue-500 text-white px-4 py-2 rounded">Simpan</button>
+</form>
